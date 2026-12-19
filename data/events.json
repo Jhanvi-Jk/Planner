@@ -1,0 +1,1294 @@
+[
+ {
+  "summary": "📘 Math: Functions I (pre-tuition)",
+  "start": "2026-12-04T17:30:00+05:30",
+  "end": "2026-12-04T19:30:00+05:30",
+  "description": "Unit 2 Functions SL 2.1–2.8 (subject guide): straight-line equations; function concept, domain, range; graphs and key features; composite and inverse functions; transformations; quadratics (completed-square, discriminant, roots). 15–20 exam-style questions; start an error log. Tip: take specific questions from this block to the 8 pm Functions tuition.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Tuition — Functions",
+  "start": "2026-12-04T20:00:00+05:30",
+  "end": "2026-12-04T21:30:00+05:30",
+  "description": "Fixed commitment (assumed 1.5 h). Focus: Functions (SL 2.2–2.11 as covered in tuition). Missed-class topics are scheduled as learn-from-scratch blocks afterwards: 2.12 tonight; 2.1 Lines, binomial 1.9–1.10, 2.15–2.16 and trig 3.1–3.4 this weekend. Tip: log every method you got wrong.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: Learn AHL 2.12 polynomials (from scratch)",
+  "start": "2026-12-04T21:45:00+05:30",
+  "end": "2026-12-04T22:45:00+05:30",
+  "description": "You missed this class — learn from scratch, don’t just revise. AHL 2.12: polynomial functions; factor and remainder theorems; sum and product of roots; polynomial graphs. 1) Watch a lesson or work through notes. 2) Copy 4–5 worked examples. 3) Then 10–15 practice questions without notes. Tip: state the theorem (factor/remainder) before substituting.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: Kick-off and A.1 overview",
+  "start": "2026-12-04T22:50:00+05:30",
+  "end": "2026-12-04T23:45:00+05:30",
+  "description": "HYE portion: A.1 Kinematics; A.2 Forces and Momentum (incl. circular motion); A.3 Work, Energy and Power; A.4 Rigid Body Dynamics; D.1 Gravitational Fields; D.2 Electrical and Magnetic Fields; P1B experimental topics. Paper: HL P1 36 marks (MCQ 20 + experiment-based 16) and P2 44 marks, total 80. Rate topics red/amber/green and start a Data-Booklet formula sheet. Skim A.1 (distance vs displacement, average vs instantaneous, SUVAT). Tip: keep a separate P1B list for uncertainties.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: Financial math (1.4)",
+  "start": "2026-12-04T23:50:00+05:30",
+  "end": "2026-12-05T00:30:00+05:30",
+  "colorId": "4",
+  "description": "Short block (40 min). Unit 1 SL 1.4: financial applications of geometric sequences — compound interest and annual depreciation. Formula, substitution, and one or two exam-style questions. AA does not officially include amortisation or annuities; skip those unless your teacher set them. Tip: identify n (years/periods) and whether interest is compounded annually before substituting."
+ },
+ {
+  "summary": "📘 Math: Learn 2.1 Lines (from scratch)",
+  "start": "2026-12-05T08:00:00+05:30",
+  "end": "2026-12-05T10:00:00+05:30",
+  "description": "You missed this class — learn from scratch. SL 2.1 equations of a straight line: gradient; intercepts; point-slope, two-point and gradient-intercept forms; parallel and perpendicular lines. 1) Watch a lesson or notes (20–30 min). 2) Worked examples of each form, including finding an equation given two points or a point and a gradient. 3) 15–20 exam-style questions. Tip: always check whether lines are parallel (same m) or perpendicular (m1 m2 = −1).",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Learn binomial 1.9–1.10 (from scratch)",
+  "start": "2026-12-05T10:15:00+05:30",
+  "end": "2026-12-05T12:00:00+05:30",
+  "description": "You missed this class — learn from scratch. SL 1.9: binomial theorem for positive integer n; Pascal’s triangle; finding a given term or coefficient. AHL 1.10 extension: counting principles, permutations and combinations, and how they link to binomial coefficients. If time, start AHL 1.11 (binomial theorem for rational exponents; partial fractions). 1) Lesson/notes. 2) Worked examples (expansion, coefficient of x^k, nCr). 3) Practice set. Tip: write the general term before expanding fully.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: A.1 Kinematics",
+  "start": "2026-12-05T13:00:00+05:30",
+  "end": "2026-12-05T15:00:00+05:30",
+  "description": "A.1: distance vs displacement; instantaneous vs average speed/velocity/acceleration; equations of uniformly accelerated motion; projectiles (no fluid resistance) resolved into components; qualitative effect of fluid resistance (time of flight, trajectory, range, terminal speed). 15–20 questions.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📈 Econ: Unit 1 and 2.1 markets",
+  "start": "2026-12-05T15:15:00+05:30",
+  "end": "2026-12-05T17:15:00+05:30",
+  "description": "Unit 1 Introduction: nature of economics; three basic questions (resource allocation, output/income distribution); models; method of economics; brief history of economic thought. Unit 2.1 Competitive markets: demand, supply, equilibrium, price mechanism and market efficiency. HL only in 2.1: critique of maximising behaviour of consumers and producers. Draw every diagram as you go.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: Sequences & series (1.2, 1.3, 1.8)",
+  "start": "2026-12-05T17:20:00+05:30",
+  "end": "2026-12-05T18:05:00+05:30",
+  "colorId": "4",
+  "description": "Short block (45 min). SL 1.2 arithmetic sequences and series (nth term, sum of n terms, sigma notation). SL 1.3 geometric sequences and series (nth term, finite sum). SL 1.8 infinite geometric series, |r|<1, sum to infinity. A few mixed questions, including identifying which type it is. Tip: write u_n and S_n formulae first, then check |r|<1 before using sum to infinity."
+ },
+ {
+  "summary": "📘 Math: Learn AHL 2.15–2.16 (from scratch)",
+  "start": "2026-12-05T18:30:00+05:30",
+  "end": "2026-12-05T20:00:00+05:30",
+  "description": "You missed these classes — learn from scratch. AHL 2.15 inverse trig functions: sin⁻¹, cos⁻¹, tan⁻¹ — domain, range, principal values, graphs, and simple equations. AHL 2.16: modulus equations and inequalities, solved graphically and analytically (including |ax+b| and |f(x)|). Split the 90 min roughly in half. 1) Lesson/notes. 2) Worked examples. 3) Practice. Tip: sketch the graph first for both inverse trig and modulus — it prevents domain mistakes. (The printed HYE sheet said “no inverse trig”; you listed 2.15 as a missed class, so it is included here.)",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: A.2 Forces",
+  "start": "2026-12-05T20:15:00+05:30",
+  "end": "2026-12-05T22:00:00+05:30",
+  "description": "A.2 Forces: Newton’s three laws; free-body diagrams and resultant force; normal force; friction Ff ≤ μs FN or Ff = μd FN; tension; Hooke’s law FH = –kx; viscous drag (Stokes) Fd = 6πηrv; buoyancy Fb = ρVg; field forces (Fg = mg, electric, magnetic). Tip: always draw a labelled FBD before writing equations.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: Logarithms (1.5, 1.7, 2.10)",
+  "start": "2026-12-05T22:15:00+05:30",
+  "end": "2026-12-06T00:15:00+05:30",
+  "colorId": "4",
+  "description": "Medium block (2 h). SL 1.5 laws of exponents and introduction to logarithms (log_a a^x = x). SL 1.7 laws of logarithms and change of base. Unit 2 exponential and log functions and equations (2.10 / 2.11): graphs, growth/decay, solving exp and log equations algebraically and with GDC. 1) Quick notes on the laws. 2) Worked examples. 3) A solid practice set. Tip: change of base and ln/log on the GDC are frequent Paper 2 marks — practise both by hand and on the calculator."
+ },
+ {
+  "summary": "📘 Math: Learn trig 3.1–3.4 (from scratch)",
+  "start": "2026-12-06T08:00:00+05:30",
+  "end": "2026-12-06T09:45:00+05:30",
+  "description": "You missed these classes — learn from scratch. Unit 3 SL only: 3.1 3D distance, midpoint, volume and surface area of cuboid, prism, pyramid, cylinder, cone, sphere; 3.2 sine and cosine rules (incl. ambiguous case) and area ½ab sin C; 3.3 angles of elevation and depression, bearings, labelled diagrams from a written statement; 3.4 radians, arc length, area of a sector. For each sub-topic: a short lesson, 2 worked examples, then practice. Tip: draw and label every diagram; write whether the angle is in degrees or radians before calculating.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: MOCK Paper 1 (exam conditions)",
+  "start": "2026-12-06T10:00:00+05:30",
+  "end": "2026-12-06T11:30:00+05:30",
+  "description": "Full 90-minute Paper 1, 80 marks, no calculator, phone away. Expect questions from the topics you have just learned from scratch (2.1 Lines, binomial 1.9–1.10, 2.12, 2.15–2.16, trig 3.1–3.4) as well as Functions and Unit 1. Do not pause the clock.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Mark mock Paper 1",
+  "start": "2026-12-06T11:40:00+05:30",
+  "end": "2026-12-06T12:25:00+05:30",
+  "description": "Mark with the official scheme. Tag each lost mark as concept / algebra slip / time, and especially flag errors on missed-class topics: lines, binomial, 2.12, 2.15, 2.16, trig 3.1–3.4. Re-do every lost question and update the error log.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: A.2 Momentum and circular motion",
+  "start": "2026-12-06T13:15:00+05:30",
+  "end": "2026-12-06T15:15:00+05:30",
+  "description": "A.2 Momentum: p = mv; impulse J = FΔt = Δp; F = Δp/Δt when mass changes; elastic and inelastic collisions and explosions; 2D collisions (HL only). Circular motion: centripetal acceleration and force; v = ωr; forces that provide centripetal force; horizontal and vertical circles (analysis at points other than top or bottom is not required).",
+  "colorId": "6"
+ },
+ {
+  "summary": "📈 Econ: 2.2 Elasticities + calculations",
+  "start": "2026-12-06T15:30:00+05:30",
+  "end": "2026-12-06T17:00:00+05:30",
+  "description": "Unit 2.2: PED, YED and PES (XED is not listed in the HYE portion). Calculations: PED, change in price/quantity demanded or total revenue; YED and change in income/quantity demanded; PES and change in price or quantity supplied. Tip: always state the formula, substitute, and comment on the meaning of the value.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: MOCK Paper 2 (GDC)",
+  "start": "2026-12-06T17:15:00+05:30",
+  "end": "2026-12-06T18:45:00+05:30",
+  "description": "Full 90-minute Paper 2, 80 marks, with GDC. Include lines, binomial coefficients, polynomials, inverse trig, modulus, and trig 3.1–3.4 as well as Functions and Unit 1 (sequences, logs, systems 1.15). Practise GDC graph intersections and equation solving.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Mark mock Paper 2",
+  "start": "2026-12-06T18:55:00+05:30",
+  "end": "2026-12-06T19:40:00+05:30",
+  "description": "Mark and re-do lost questions, with extra attention to the from-scratch topics (2.1, 1.9–1.10, 2.12, 2.15, 2.16, 3.1–3.4). List a top-5 weakness list for tomorrow morning. Tip: check GDC mode (radians vs degrees) and batteries tonight.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: A.3 Work, energy and power",
+  "start": "2026-12-06T19:50:00+05:30",
+  "end": "2026-12-06T21:20:00+05:30",
+  "description": "A.3: conservation of energy; Sankey diagrams; W = Fs cos θ; work–energy; mechanical energy (translational KE, GPE ΔEp = mgΔh near Earth, elastic Ep = ½k(Δx)²); conservation when resistive forces are absent; power P = ΔW/Δt = F·v; efficiency; energy density of fuel sources.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: Light final review",
+  "start": "2026-12-06T21:25:00+05:30",
+  "end": "2026-12-06T21:55:00+05:30",
+  "description": "Formula-sheet skim of the missed-class topics: 2.1 line formulae; binomial general term and nCr; 2.12 factor/remainder and roots; 2.15 inverse-trig domains; 2.16 modulus; 3.1–3.4 trig formulae (incl. radians). Then a short checklist of Unit 1 items you did not miss class for (1.1–1.8 and 1.15 systems). Re-read the error log. No new topics. Stop 21:55 — P1 is at 08:30.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Pre-exam light review",
+  "start": "2026-12-07T07:00:00+05:30",
+  "end": "2026-12-07T07:30:00+05:30",
+  "description": "Error log and formula booklet only, with priority on last weekend’s from-scratch topics (lines 2.1, binomial 1.9–1.10, 2.12, 2.15, 2.16, trig 3.1–3.4). No new material. Pack ID, pens, GDC, spare batteries, geometry set. At school for the rest of the day (two exams). Report by 08:15.",
+  "colorId": "4"
+ },
+ {
+  "summary": "EXAM: Math AA HL P1",
+  "start": "2026-12-07T08:30:00+05:30",
+  "end": "2026-12-07T10:00:00+05:30",
+  "description": "Paper 1: 80 marks, 90 minutes, no calculator. Portions: Unit 1 Number and algebra (SL 1.1–1.9, AHL 1.10, 1.11, 1.15) including binomial 1.9 / 1.10; Unit 2 Functions (SL 2.1–2.11 including 2.1 Lines, AHL 2.12, 2.15, 2.16); Unit 3 Geometry and trigonometry (SL 3.1–3.4). Report 08:15 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "EXAM: Math AA HL P2",
+  "start": "2026-12-07T10:45:00+05:30",
+  "end": "2026-12-07T12:15:00+05:30",
+  "description": "Paper 2: 80 marks, 90 minutes, GDC allowed. Same HYE units as Paper 1, including lines 2.1, binomial 1.9–1.10, AHL 2.12, 2.15 and 2.16, and trig 3.1–3.4. Report 10:30 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "📈 Econ: 2.3 Government intervention",
+  "start": "2026-12-07T16:00:00+05:30",
+  "end": "2026-12-07T16:40:00+05:30",
+  "description": "Unit 2.3: government intervention in markets — price controls (ceilings and floors), indirect taxes, and subsidies. Draw and label each diagram (shift, new equilibrium, shortage or surplus). Continues at 17:50 with the HL calculations. Tip: one clearly labelled diagram is worth more than a long paragraph.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: P1/P2 debrief + start Paper 3",
+  "start": "2026-12-07T16:45:00+05:30",
+  "end": "2026-12-07T17:45:00+05:30",
+  "description": "Jot down shaky questions from P1/P2 while fresh, especially any on lines, binomial, 2.12, 2.15, 2.16 or trig 3.1–3.4 — re-do those first. Then start Paper 3 (30 marks, 1 task, 45 min, same units). Read one past P3 and attempt the opening parts with full reasoning. (After school — two-exam day.)",
+  "colorId": "4"
+ },
+ {
+  "summary": "📈 Econ: 2.3 HL calculations",
+  "start": "2026-12-07T17:50:00+05:30",
+  "end": "2026-12-07T18:55:00+05:30",
+  "description": "Unit 2.3 HL calculations: consumer and producer surplus from a diagram; effects of price ceilings and floors, indirect taxes and subsidies on markets and stakeholders; welfare loss from a diagram. Paper 3 is 30 marks, 1 question, 55 minutes. Finish before 19:00 Physics tuition. Tip: write the formula, substitute, then interpret the result.",
+  "colorId": "8"
+ },
+ {
+  "summary": "⚛️ Physics: Tuition",
+  "start": "2026-12-07T19:00:00+05:30",
+  "end": "2026-12-07T19:30:00+05:30",
+  "description": "Fixed Monday commitment, scheduled 19:00–19:30 so it does not overlap the existing calendar event “Jhanvi” (19:30–20:30). If tuition actually runs longer, it may collide with that event — adjust in person. Portion focus: A.1–A.4, D.1–D.2, P1B.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: P3 practice",
+  "start": "2026-12-07T20:45:00+05:30",
+  "end": "2026-12-07T22:30:00+05:30",
+  "description": "Paper 3 practice (30 marks, 1 task, 45 min format — use the extra time to write and mark). Pick a past P3 on Units 1–3, preferably binomial 1.9–1.10 or polynomials 2.12 if those felt shaky in today’s P1/P2. Write full reasoning, then mark and log errors. Physics A.4 was moved to tomorrow 13:30–15:15.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: D.1 Gravitational fields",
+  "start": "2026-12-08T08:00:00+05:30",
+  "end": "2026-12-08T10:00:00+05:30",
+  "description": "D.1 SL+HL: Kepler’s three laws; Newton’s law of gravitation; when extended bodies may be treated as point masses; gravitational field strength g; field lines. HL also: gravitational potential energy from infinity; potential Vg; g as potential gradient; W = mΔVg; equipotential surfaces; escape speed; orbital speed.",
+  "colorId": "6"
+ },
+ {
+  "summary": "⚛️ Physics: D.2 Electric and magnetic fields",
+  "start": "2026-12-08T10:15:00+05:30",
+  "end": "2026-12-08T12:15:00+05:30",
+  "description": "D.2 SL+HL: force between charges; Coulomb’s law; charge conservation; uniform field between plates E = V/d; Millikan and charge quantisation; charging by friction, induction and contact, and earthing; E = F/q; electric and magnetic field lines. HL also: electric potential energy; potential Ve; E as potential gradient; W = qΔVe; equipotentials.",
+  "colorId": "6"
+ },
+ {
+  "summary": "⚛️ Physics: A.4 Rigid body dynamics",
+  "start": "2026-12-08T13:30:00+05:30",
+  "end": "2026-12-08T15:15:00+05:30",
+  "description": "Moved from Mon 7 evening. A.4 (HL): torque τ = Fr sin θ; rotational equilibrium; angular displacement, velocity and acceleration; equations of uniform angular acceleration; moment of inertia I = Σmr² and I for cylinder, disk, sphere; τ = Iα; angular momentum L = Iω and its conservation; angular impulse ΔL = τΔt; rotational kinetic energy.",
+  "colorId": "6"
+ },
+ {
+  "summary": "⚛️ Physics: P1B experiments + mixed practice",
+  "start": "2026-12-08T15:30:00+05:30",
+  "end": "2026-12-08T17:15:00+05:30",
+  "description": "P1B (formulas linked to lab work; focus on uncertainties and propagation): stress–strain, Young’s, bulk and rigidity moduli; pressure due to a fluid column and Pascal’s law; terminal velocity (Stokes’ law); Bernoulli’s equation. Then mixed A.1–A.4 questions (A.4 was just covered). Paper 1 is 36 marks (MCQ 20 + experiment-based 16).",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: P3 practice — binomial / 2.12",
+  "start": "2026-12-08T17:30:00+05:30",
+  "end": "2026-12-08T18:30:00+05:30",
+  "description": "Follow-up on missed-class topics. One 45-minute P3-style investigation (30 marks, 1 task) built around binomial coefficients / counting (1.9–1.10) or polynomial patterns (AHL 2.12). Write full reasoning. Then check the mark scheme and add errors to the log.",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: Timed paper practice",
+  "start": "2026-12-08T19:00:00+05:30",
+  "end": "2026-12-08T20:30:00+05:30",
+  "description": "Timed MCQ (about 20 marks) plus 2–3 long-answer or experiment-based questions from A.1–A.4, D.1–D.2 and P1B. Mark and log errors.",
+  "colorId": "6"
+ },
+ {
+  "summary": "⚛️ Physics: Formula sheet + light review",
+  "start": "2026-12-08T20:45:00+05:30",
+  "end": "2026-12-08T23:00:00+05:30",
+  "description": "Finalise the formula sheet, including A.4 (torque, I, L, rotational KE). Review the error list, units and sig figs; skim Kepler, Coulomb, energy, circular motion, and P1B uncertainty formulae. Stop 23:00 — Physics exam 08:30 tomorrow. Tip: practise one uncertainty-propagation question and one A.4 torque/I question tonight.",
+  "colorId": "6"
+ },
+ {
+  "summary": "⚛️ Physics: Pre-exam light review",
+  "start": "2026-12-09T07:00:00+05:30",
+  "end": "2026-12-09T07:45:00+05:30",
+  "description": "Formula sheet and error list only. Pack calculator, pens, ruler. Report 08:15.",
+  "colorId": "6"
+ },
+ {
+  "summary": "EXAM: Physics HL",
+  "start": "2026-12-09T08:30:00+05:30",
+  "end": "2026-12-09T11:00:00+05:30",
+  "description": "Physics HL HYE: Paper 1 36 marks (MCQ 20 + experiment-based 16) and Paper 2 44 marks; total 80. Portions: A.1 Kinematics; A.2 Forces and Momentum (incl. circular motion, and 2D collisions HL); A.3 Work, Energy and Power; A.4 Rigid Body Dynamics; D.1 Gravitational Fields; D.2 Electrical and Magnetic Fields; P1B experimental topics. Report 08:15 (15 min before).",
+  "colorId": "11"
+ },
+ {
+  "summary": "📈 Econ: 2.4 Market failure I",
+  "start": "2026-12-09T13:30:00+05:30",
+  "end": "2026-12-09T15:30:00+05:30",
+  "description": "Unit 2.4: common-pool resources; market failure and externalities (private vs social benefits and costs); negative production externalities; negative consumption externalities. Diagrams for each case and possible government responses already covered in 2.3.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: 2.5 Market failure II (incl. HL)",
+  "start": "2026-12-09T15:45:00+05:30",
+  "end": "2026-12-09T17:30:00+05:30",
+  "description": "Unit 2.5: positive production and consumption externalities; public goods. HL only: asymmetric information; equity in the distribution of income and wealth. No macroeconomics or global economy in this HYE portion.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: P3 practice — lines / 2.16",
+  "start": "2026-12-09T17:45:00+05:30",
+  "end": "2026-12-09T18:45:00+05:30",
+  "description": "Follow-up on missed-class topics. One 45-minute P3-style task using straight-line geometry (2.1) and/or modulus functions and inequalities (AHL 2.16). Write full reasoning and mark it.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📈 Econ: Paper 2 practice",
+  "start": "2026-12-09T19:00:00+05:30",
+  "end": "2026-12-09T21:00:00+05:30",
+  "description": "P2 format (HYE): 25 marks (except the 15-marker), 1 hour. Timed data-response with diagrams. Use command terms precisely (define / explain / evaluate).",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Mixed 2.1–2.5 + calculations",
+  "start": "2026-12-10T08:00:00+05:30",
+  "end": "2026-12-10T10:00:00+05:30",
+  "description": "Rapid review of Units 1–2 (2.1–2.5). Drill HL calculations: surplus, price ceilings/floors, indirect taxes and subsidies, welfare loss, plus PED/YED/PES. Redraw key diagrams from memory.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Paper 3 calculation practice",
+  "start": "2026-12-10T10:15:00+05:30",
+  "end": "2026-12-10T12:00:00+05:30",
+  "description": "P3 format: 30 marks, 1 question, 55 minutes. Practise a full quantitative question (surplus, tax/subsidy incidence, elasticities, welfare). Then mark and fix slips.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Timed P2 + P3 simulation",
+  "start": "2026-12-10T13:30:00+05:30",
+  "end": "2026-12-10T15:25:00+05:30",
+  "description": "Simulate the real 1 h 55 min paper: P2 1 hour (25 marks, except 15-marker) then P3 55 minutes (30 marks, 1 question). Mark and fix errors. Matches tomorrow’s 08:30–10:25 slot.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Mark simulation + gaps",
+  "start": "2026-12-10T15:40:00+05:30",
+  "end": "2026-12-10T16:25:00+05:30",
+  "description": "Mark the timed simulation. Redo every lost calculation and rewrite one weak diagram. Tip: on P3, write the formula, substitute, then interpret — don’t jump to the number.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: P3 practice — 2.15 / trig 3.1–3.4",
+  "start": "2026-12-10T16:45:00+05:30",
+  "end": "2026-12-10T17:45:00+05:30",
+  "description": "Follow-up on missed-class topics. One 45-minute P3-style task involving inverse trig (AHL 2.15) and/or Unit 3 (3.1–3.4: 3D geometry, sine/cosine rules, bearings, radians). Write full reasoning and mark it.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📖 English: Paper 1 practice I",
+  "start": "2026-12-10T18:00:00+05:30",
+  "end": "2026-12-10T19:30:00+05:30",
+  "description": "Unit 1 Readers, Writers and Texts. SL Paper 1: 1 hour 15 minutes; answer one of two unseen texts (35% of the IB grade). Practise a print advert or an opinion column: audience, purpose, context, stylistic features, structure. Self-mark against criteria A–D.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Light review",
+  "start": "2026-12-10T19:45:00+05:30",
+  "end": "2026-12-10T20:30:00+05:30",
+  "description": "Diagrams checklist (2.1–2.5) and key definitions. Stop 20:30 — exam 08:30.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📈 Econ: Pre-exam light review",
+  "start": "2026-12-11T07:00:00+05:30",
+  "end": "2026-12-11T07:45:00+05:30",
+  "description": "Skim diagrams and HL calculation steps only. Report 08:15.",
+  "colorId": "8"
+ },
+ {
+  "summary": "EXAM: Economics HL (P2 + P3)",
+  "start": "2026-12-11T08:30:00+05:30",
+  "end": "2026-12-11T10:25:00+05:30",
+  "description": "HYE is P2 + P3 only (no Paper 1): 1 h 55 min, 08:30–10:25. P2: 25 marks (except 15-marker), 1 hour. P3: 30 marks, 1 question, 55 minutes. Portions: Unit 1 Introduction; Unit 2 Microeconomics 2.1–2.5 (incl. HL items and listed calculations). Report 08:15 (15 min before).",
+  "colorId": "11"
+ },
+ {
+  "summary": "📖 English: Paper 1 practice II",
+  "start": "2026-12-11T13:30:00+05:30",
+  "end": "2026-12-11T15:30:00+05:30",
+  "description": "Unit 1 text types: scientific articles, infographics, blogs. Two ~45 min guided analyses. SL: one unseen text in 1 h 15 min. Practise a clear thesis, quoted evidence, and effect on the audience.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: P3 problem-solving — mixed missed topics",
+  "start": "2026-12-11T15:45:00+05:30",
+  "end": "2026-12-11T17:45:00+05:30",
+  "description": "Two shorter P3-style parts (or one full 45-min task) mixing the topics you learned from scratch: binomial 1.9–1.10, lines 2.1, polynomials 2.12, inverse trig 2.15, modulus 2.16, and trig 3.1–3.4. Full written reasoning. Target whatever is still weakest on the error log.",
+  "colorId": "4"
+ },
+ {
+  "summary": "🇫🇷 French: Identity + core grammar",
+  "start": "2026-12-11T18:00:00+05:30",
+  "end": "2026-12-11T20:00:00+05:30",
+  "description": "Theme Identity: family, personal relationships, clothes, healthy eating, junk food, allergies, dietary restrictions, shops, markets, supermarkets, restaurants, menus, culinary traditions, health and emergencies. Grammar: present tense, possessive adjectives, partitive articles, reflexive verbs. Vocabulary flashcards.",
+  "colorId": "4"
+ },
+ {
+  "summary": "💻 CS: A1.1 Hardware and A1.2 Data & logic",
+  "start": "2026-12-11T20:15:00+05:30",
+  "end": "2026-12-11T22:15:00+05:30",
+  "description": "SL only (skip HL: A1.1.3 CPU vs GPU, A1.1.6 pipelining). A1.1: CPU components, GPU role, types of primary memory, fetch–decode–execute, internal/external secondary storage, compression, cloud-computing services. A1.2: methods of representing data; binary storage; logic gates; truth tables; logic diagrams. Exam: one paper, 1 h 15 min, 50 marks.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: Paper 3 deep practice",
+  "start": "2026-12-12T08:00:00+05:30",
+  "end": "2026-12-12T10:00:00+05:30",
+  "description": "Two P3 investigations (30 marks, 1 task, 45 min each) on Units 1–3, with at least one task using a missed-class topic (binomial, 2.12, 2.15–2.16, or trig 3.1–3.4). Justify every step — P3 rewards reasoning.",
+  "colorId": "4"
+ },
+ {
+  "summary": "💻 CS: A1.3 Operating systems + B1 thinking",
+  "start": "2026-12-12T10:15:00+05:30",
+  "end": "2026-12-12T12:15:00+05:30",
+  "description": "A1.3 SL only (skip HL A1.3.5–A1.3.7 and all of A1.4 Translation): role and functions of an OS; scheduling approaches; polling vs interrupt handling. B1 Computational thinking: problem specification; fundamental concepts; applying them to CS problems; trace flowcharts for programming algorithms.",
+  "colorId": "6"
+ },
+ {
+  "summary": "🇫🇷 French: Experiences + listening/reading",
+  "start": "2026-12-12T13:30:00+05:30",
+  "end": "2026-12-12T15:30:00+05:30",
+  "description": "Theme Experiences: vacations, holiday activities, types of vacations, leisure, festivals and celebrations, local customs, food, traditions, tourist information. Grammar: passé composé, futur proche, imperative, prepositions. Practise Paper 2 Listening (25 marks) and Reading (40 marks).",
+  "colorId": "4"
+ },
+ {
+  "summary": "💻 CS: B2.1–B2.3 Programming",
+  "start": "2026-12-12T15:45:00+05:30",
+  "end": "2026-12-12T17:45:00+05:30",
+  "description": "B2.1: global/local variables and data types; substrings; exception handling; debugging. B2.2: static vs dynamic structures; arrays and lists; stack (LIFO); queue (FIFO). B2.3: sequence, selection, loops, functions and modularisation. Construct and trace short programs / trace tables.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📖 English: Timed Paper 1",
+  "start": "2026-12-12T18:30:00+05:30",
+  "end": "2026-12-12T20:00:00+05:30",
+  "description": "Full timed SL Paper 1 (1 h 15 min, one of two unseen texts). Use a comic strip, political cartoon, interview/podcast, or graffiti from the Unit 1 list. Self-mark A–D.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: Mixed review — missed-topic error log",
+  "start": "2026-12-12T20:15:00+05:30",
+  "end": "2026-12-12T21:45:00+05:30",
+  "description": "Re-attempt errors from the Dec 6 mocks and this week’s P3 work, especially lines 2.1, binomial 1.9–1.10, 2.12, 2.15, 2.16 and trig 3.1–3.4. Stay inside the HYE units so skills stay fresh for P3 on Dec 14.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📘 Math: Paper 3 mock + review",
+  "start": "2026-12-13T08:00:00+05:30",
+  "end": "2026-12-13T10:00:00+05:30",
+  "description": "Timed 45-minute Paper 3 (30 marks, 1 task) under exam conditions, then mark and fix gaps. Prefer a task that draws on 2.12, 2.15–2.16, binomial or trig 3.1–3.4 if you still feel shaky there. This matches the Dec 14 11:45–12:30 slot.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📖 English: Final Paper 1 practice",
+  "start": "2026-12-13T10:15:00+05:30",
+  "end": "2026-12-13T12:15:00+05:30",
+  "description": "Two more Unit 1 analyses from the leftover text types (print ad, scientific article, infographic, blog, comic, cartoon, opinion column, interview/podcast, graffiti). Review structure of a model paragraph.",
+  "colorId": "8"
+ },
+ {
+  "summary": "🇫🇷 French: Paper 1 writing formats",
+  "start": "2026-12-13T13:30:00+05:30",
+  "end": "2026-12-13T15:30:00+05:30",
+  "description": "Paper 1 Writing: 30 marks. Timed practice of the set formats: informal email, informal letter, postcard, journal intime, blog, article. Use Identity and Experiences vocabulary plus present, passé composé, futur proche, imperative, possessives, partitives, reflexives and prepositions. Tip: hit the required format features (greeting, sign-off, register) before chasing length.",
+  "colorId": "4"
+ },
+ {
+  "summary": "💻 CS: B2.4 Algorithms + B2.5 files",
+  "start": "2026-12-13T15:45:00+05:30",
+  "end": "2026-12-13T17:15:00+05:30",
+  "description": "B2.4 SL only (skip HL recursion B2.4.4–B2.4.5): Big O and scalability; trace/construct linear and binary search; bubble sort and selection sort, time and space complexity. B2.5: file-processing operations. Flashcards of command terms.",
+  "colorId": "6"
+ },
+ {
+  "summary": "📘 Math: Final Paper 3 review — missed topics",
+  "start": "2026-12-13T18:30:00+05:30",
+  "end": "2026-12-13T20:00:00+05:30",
+  "description": "Final recap of the from-scratch topics before P3: 2.1 line equations; binomial 1.9–1.10 (and 1.11 if used); 2.12 factor/remainder and roots; 2.15 inverse-trig domains and graphs; 2.16 modulus; 3.1–3.4 formulae and diagram skills. Also skim P3 techniques: pattern spotting, generalisation, GDC use. No new topics.",
+  "colorId": "4"
+ },
+ {
+  "summary": "📖 English: Light review",
+  "start": "2026-12-13T20:30:00+05:30",
+  "end": "2026-12-13T21:30:00+05:30",
+  "description": "Reread key stylistic terms and a model analysis. Stop 21:30 — English P1 is 08:30. Tomorrow is a two-exam school day, so there is no daytime study between 07:30 and 16:30.",
+  "colorId": "8"
+ },
+ {
+  "summary": "📘 Math: Logs & sequences practice (before P3)",
+  "start": "2026-12-13T21:40:00+05:30",
+  "end": "2026-12-13T22:25:00+05:30",
+  "colorId": "4",
+  "description": "Short follow-up (45 min) before Paper 3. Mixed practice: log laws and exp/log equations (1.5, 1.7, 2.10); arithmetic/geometric/infinite series (1.2, 1.3, 1.8); one compound-interest or depreciation question (1.4) if time. Re-do any slips from the Dec 6 mocks. Ends 22:25 — English and Math exams tomorrow, so stop after this."
+ },
+ {
+  "summary": "📖 English: Pre-exam light review",
+  "start": "2026-12-14T07:00:00+05:30",
+  "end": "2026-12-14T07:30:00+05:30",
+  "description": "Terms list and Paper 1 structure only. No new material. At school for the rest of the day (English P1 and Math P3). Report 08:15.",
+  "colorId": "8"
+ },
+ {
+  "summary": "EXAM: English Lang & Lit SL P1",
+  "start": "2026-12-14T08:30:00+05:30",
+  "end": "2026-12-14T09:45:00+05:30",
+  "description": "ENGLISH ASL P1, 08:30–09:45 (1 h 15 min). SL: answer one of two unseen texts. Unit 1 Readers, Writers and Texts — possible types: print ads, scientific articles, infographics, comic strips, blogs, political cartoons, opinion columns, interviews and podcasts, graffiti. Report 08:15 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "EXAM: Math AA HL P3",
+  "start": "2026-12-14T11:45:00+05:30",
+  "end": "2026-12-14T12:30:00+05:30",
+  "description": "Paper 3: 30 marks, 1 task, 45 minutes (11:45–12:30). Same HYE units as P1/P2, including lines 2.1, binomial 1.9–1.10, AHL 2.12, 2.15 and 2.16, and trig 3.1–3.4. Report 11:30 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "🇫🇷 French: Paper 2 listening and reading",
+  "start": "2026-12-14T16:45:00+05:30",
+  "end": "2026-12-14T18:30:00+05:30",
+  "description": "Paper 2 Listening 25 marks (exam 08:15–09:00 tomorrow, report 08:00) and Reading 40 marks (10:00–11:00, report 09:45). Practise one listening set and one reading set on Identity and Experiences. Mark immediately. (Moved to after school — two-exam day.)",
+  "colorId": "4"
+ },
+ {
+  "summary": "⚛️ Physics: Tuition",
+  "start": "2026-12-14T19:00:00+05:30",
+  "end": "2026-12-14T19:30:00+05:30",
+  "description": "Fixed Monday commitment, 19:00–19:30 so it does not overlap the existing “Jhanvi” event (19:30–20:30). If tuition runs longer, adjust in person.",
+  "colorId": "8"
+ },
+ {
+  "summary": "🇫🇷 French: Paper 1 writing + light review",
+  "start": "2026-12-14T20:45:00+05:30",
+  "end": "2026-12-14T22:00:00+05:30",
+  "description": "Paper 1 Writing, 30 marks (exam 11:45–12:45, report 11:30). Timed practice in one of: informal email, informal letter, postcard, journal intime, blog, article. Then a short grammar checklist: present, passé composé, futur proche, imperative, possessives, partitives, reflexives, prepositions. Stop 22:00.",
+  "colorId": "4"
+ },
+ {
+  "summary": "🇫🇷 French: Pre-exam light review",
+  "start": "2026-12-15T07:00:00+05:30",
+  "end": "2026-12-15T07:30:00+05:30",
+  "description": "Verb tables and key vocabulary only. At school for the rest of the day (three French papers). Report 08:00 for Paper 2 Listening.",
+  "colorId": "4"
+ },
+ {
+  "summary": "EXAM: French ab initio P2 (Listening)",
+  "start": "2026-12-15T08:15:00+05:30",
+  "end": "2026-12-15T09:00:00+05:30",
+  "description": "Modern Lang ABSL Paper 2 Listening, 25 marks, 08:15–09:00. Themes: Identity and Experiences. Report 08:00 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "EXAM: French ab initio P2 (Reading)",
+  "start": "2026-12-15T10:00:00+05:30",
+  "end": "2026-12-15T11:00:00+05:30",
+  "description": "Modern Lang ABSL Paper 2 Reading, 40 marks, 10:00–11:00. Same themes. Report 09:45 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "EXAM: French ab initio P1 (Writing)",
+  "start": "2026-12-15T11:45:00+05:30",
+  "end": "2026-12-15T12:45:00+05:30",
+  "description": "Modern Lang ABSL Paper 1 Writing, 30 marks, 11:45–12:45. Formats: informal email, informal letter, postcard, journal intime, blog, article. Grammar: present, passé composé, futur proche, imperative, possessive adjectives, partitive articles, reflexive verbs, prepositions. Report 11:30 (15 min before). At school all day.",
+  "colorId": "11"
+ },
+ {
+  "summary": "💻 CS: A1 review",
+  "start": "2026-12-15T16:45:00+05:30",
+  "end": "2026-12-15T18:15:00+05:30",
+  "description": "A1 SL only: hardware and operation (A1.1, skip HL 1.3 and 1.6); data representation and logic (A1.2); operating systems (A1.3, skip HL 1.3.5–1.3.7). A1.4 Translation is HL only — not in the SL portion. Short-answer drill. (Moved to after school — three-exam day.)",
+  "colorId": "6"
+ },
+ {
+  "summary": "💻 CS: B1 and B2 review",
+  "start": "2026-12-15T18:30:00+05:30",
+  "end": "2026-12-15T20:00:00+05:30",
+  "description": "B1 computational thinking and flowcharts. B2 programming: fundamentals, data structures (arrays, lists, stack, queue), constructs, algorithms (Big O, linear/binary search, bubble/selection sort — no recursion), file processing. Trace tables and short methods.",
+  "colorId": "6"
+ },
+ {
+  "summary": "💻 CS: Timed paper (50 marks)",
+  "start": "2026-12-15T20:15:00+05:30",
+  "end": "2026-12-15T21:30:00+05:30",
+  "description": "Timed 75-minute paper matching the exam format: one SL paper, 1 h 15 min, 50 marks. Then a short mark-and-skim of command terms and weak definitions. Stop 21:30.",
+  "colorId": "6"
+ },
+ {
+  "summary": "💻 CS: Final review",
+  "start": "2026-12-16T09:00:00+05:30",
+  "end": "2026-12-16T11:00:00+05:30",
+  "description": "Weak-topic review from yesterday’s timed paper (A1 + B1 + B2, SL only). Break by 11:30. Report 12:00.",
+  "colorId": "6"
+ },
+ {
+  "summary": "EXAM: Computer Science SL",
+  "start": "2026-12-16T12:15:00+05:30",
+  "end": "2026-12-16T13:30:00+05:30",
+  "description": "One SL paper only: 1 hour 15 minutes, 50 marks, 12:15–13:30. Portions: A1 Computer fundamentals (SL items of A1.1–A1.3); B1 Computational thinking; B2 Programming (B2.1–B2.5, excluding HL recursion). Report 12:00 (15 min before).",
+  "colorId": "11"
+ },
+ {
+  "summary": "IEO: Micro I: demand, supply, elasticity, surplus",
+  "start": "2026-12-17T07:00:00+05:30",
+  "end": "2026-12-17T09:00:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong, micro chapters; then 20 MCQs on them; start the error log (question, why wrong, rule)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Autopsy of the 23/50 midterm",
+  "start": "2026-12-17T09:30:00+05:30",
+  "end": "2026-12-17T11:00:00+05:30",
+  "description": "Redo every lost question; tag each loss: concept / algebra slip / calculator / time. Pick the top 2 topics to fix first",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: SAT setup",
+  "start": "2026-12-17T11:15:00+05:30",
+  "end": "2026-12-17T12:00:00+05:30",
+  "description": "Check you are registered for the Mar 6, 2027 SAT (register by Feb 19); install Bluebook and sign in",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: outline",
+  "start": "2026-12-17T14:00:00+05:30",
+  "end": "2026-12-17T15:30:00+05:30",
+  "description": "Write the research question, 3 claims, data you will use and section headings; read HSJAR's submission info",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Find out why it is paused",
+  "start": "2026-12-17T16:30:00+05:30",
+  "end": "2026-12-17T17:15:00+05:30",
+  "description": "Open your Vercel project, read the pause notice, screenshot it, decide: fix there or move to Netlify free tier",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-17T19:30:00+05:30",
+  "end": "2026-12-17T20:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-17T20:15:00+05:30",
+  "end": "2026-12-17T20:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Micro II: costs, market structures, externalities, public goods",
+  "start": "2026-12-18T07:00:00+05:30",
+  "end": "2026-12-18T09:00:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong, micro chapters; 20 MCQs; add every miss to the error log",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Exponents and logs",
+  "start": "2026-12-18T09:30:00+05:30",
+  "end": "2026-12-18T11:00:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Algebra: linear equations and systems",
+  "start": "2026-12-18T11:15:00+05:30",
+  "end": "2026-12-18T12:00:00+05:30",
+  "description": "Khan Academy official SAT prep, Algebra, 15 questions untimed then review",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: sources",
+  "start": "2026-12-18T14:00:00+05:30",
+  "end": "2026-12-18T15:30:00+05:30",
+  "description": "Collect 8-10 sources (budget documents, RBI/World Bank data, 3-4 papers); one line each on what they give you",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Redeploy the site",
+  "start": "2026-12-18T16:00:00+05:30",
+  "end": "2026-12-18T17:30:00+05:30",
+  "description": "Fix the cause or redeploy on Netlify; check pages load on phone; save the live URL",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-18T19:30:00+05:30",
+  "end": "2026-12-18T20:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-18T20:15:00+05:30",
+  "end": "2026-12-18T20:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: MOCK 1 (45 MCQs, 60 min)",
+  "start": "2026-12-19T07:00:00+05:30",
+  "end": "2026-12-19T08:15:00+05:30",
+  "description": "Mock 1 from Captain Yu-Wong, in one sitting, no notes. Rule: leave a question blank unless you can cut it to 2 options (Round 1 tie-break favours fewer attempted)",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Mock 1 review",
+  "start": "2026-12-19T08:30:00+05:30",
+  "end": "2026-12-19T09:30:00+05:30",
+  "description": "Mark it, log every miss, mark which were guesses and how many guesses were right",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: SAT practice test 1 (diagnostic)",
+  "start": "2026-12-19T11:00:00+05:30",
+  "end": "2026-12-19T13:30:00+05:30",
+  "description": "Bluebook full-length practice test 1, timed, with the real break. Note your score by section",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: literature notes",
+  "start": "2026-12-19T14:30:00+05:30",
+  "end": "2026-12-19T16:00:00+05:30",
+  "description": "Finish source notes; write 150 words on what existing work misses",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: Weakest topic from Mock 1",
+  "start": "2026-12-19T19:30:00+05:30",
+  "end": "2026-12-19T20:15:00+05:30",
+  "description": "Reread that notes-pack chapter and do 10 fresh MCQs on it",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Macro I: GDP, circular flow, AD/AS, multiplier",
+  "start": "2026-12-20T07:00:00+05:30",
+  "end": "2026-12-20T09:00:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong, macro chapters; 20 MCQs; error log",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Review SAT test 1",
+  "start": "2026-12-20T09:30:00+05:30",
+  "end": "2026-12-20T10:30:00+05:30",
+  "description": "Bluebook review of every miss; write the rule for each in a sheet; pick 2 weakest domains for next week",
+  "colorId": "6"
+ },
+ {
+  "summary": "Abstract: Iran data-file abstract: scope",
+  "start": "2026-12-20T11:00:00+05:30",
+  "end": "2026-12-20T12:00:00+05:30",
+  "description": "Write one page: question, dataset, method, what the weekly country-popularity data can show; list what is still missing",
+  "colorId": "6"
+ },
+ {
+  "summary": "Rest: Half-day off",
+  "start": "2026-12-20T13:00:00+05:30",
+  "end": "2026-12-20T22:45:00+05:30",
+  "description": "No study. Plan tomorrow in 5 min before bed"
+ },
+ {
+  "summary": "IEO: Macro II: money, banks, inflation, unemployment, policy",
+  "start": "2026-12-21T07:00:00+05:30",
+  "end": "2026-12-21T09:00:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong, macro chapters; 20 MCQs; error log",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Sequences and series (AP and GP)",
+  "start": "2026-12-21T09:30:00+05:30",
+  "end": "2026-12-21T11:00:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Reading and Writing: boundaries and punctuation",
+  "start": "2026-12-21T11:15:00+05:30",
+  "end": "2026-12-21T12:00:00+05:30",
+  "description": "Khan Academy official SAT prep, Standard English conventions, 15 questions",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: data and charts",
+  "start": "2026-12-21T14:00:00+05:30",
+  "end": "2026-12-21T15:30:00+05:30",
+  "description": "Pull the numbers you need, build the 2-3 key charts or tables",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Add analytics and a feedback form",
+  "start": "2026-12-21T16:30:00+05:30",
+  "end": "2026-12-21T17:30:00+05:30",
+  "description": "Add Vercel Analytics or Plausible and a 3-question feedback form so you can count real users",
+  "colorId": "8"
+ },
+ {
+  "summary": "⚛️ Physics: Tuition",
+  "start": "2026-12-21T19:00:00+05:30",
+  "end": "2026-12-21T19:30:00+05:30",
+  "description": "Fixed Monday commitment, 19:00–19:30 so it does not overlap the existing “Jhanvi” event (19:30–20:30). If tuition runs longer, adjust in person.",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-21T20:30:00+05:30",
+  "end": "2026-12-21T21:15:00+05:30",
+  "description": "Redo wrong MCQs; flashcards",
+  "colorId": "4"
+ },
+ {
+  "summary": "Teaching evidence: Build the pre/post quiz",
+  "start": "2026-12-21T21:15:00+05:30",
+  "end": "2026-12-21T22:00:00+05:30",
+  "description": "10 questions on budgeting, needs vs wants, scarcity; same quiz before and after. Grok Bot can draft it plus a tracking sheet",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Trade, exchange rates, balance of payments, development, India snapshot",
+  "start": "2026-12-22T07:00:00+05:30",
+  "end": "2026-12-22T09:00:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong, international and Indian economy sections; 20 MCQs; error log",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Binomial theorem and counting",
+  "start": "2026-12-22T09:30:00+05:30",
+  "end": "2026-12-22T11:00:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Math: advanced math (quadratics, exponentials)",
+  "start": "2026-12-22T11:15:00+05:30",
+  "end": "2026-12-22T12:00:00+05:30",
+  "description": "Khan Academy SAT, Advanced Math; use Desmos in Bluebook",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: analysis",
+  "start": "2026-12-22T14:00:00+05:30",
+  "end": "2026-12-22T15:30:00+05:30",
+  "description": "Run the analysis; write down what each chart shows in one sentence",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Tidy landing page and test with 5 people",
+  "start": "2026-12-22T16:30:00+05:30",
+  "end": "2026-12-22T17:30:00+05:30",
+  "description": "Send the link to 5 students or parents, collect their feedback form answers",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-22T19:30:00+05:30",
+  "end": "2026-12-22T20:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-22T20:15:00+05:30",
+  "end": "2026-12-22T20:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Statistics for Economics and finance ratios",
+  "start": "2026-12-23T07:00:00+05:30",
+  "end": "2026-12-23T08:30:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong statistics pages 63-82; 20 MCQs on mean/median/mode, index numbers, correlation, ratios",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Polynomials, factor and remainder theorem",
+  "start": "2026-12-23T09:30:00+05:30",
+  "end": "2026-12-23T11:00:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Reading and Writing: transitions and synthesis",
+  "start": "2026-12-23T11:15:00+05:30",
+  "end": "2026-12-23T12:00:00+05:30",
+  "description": "Khan Academy official SAT prep, Expression of ideas, 15 questions",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: write results",
+  "start": "2026-12-23T14:00:00+05:30",
+  "end": "2026-12-23T15:30:00+05:30",
+  "description": "Write the results section (500 words) with your charts",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: MOCK 2 (45 MCQs, 60 min) + review",
+  "start": "2026-12-23T19:00:00+05:30",
+  "end": "2026-12-23T20:15:00+05:30",
+  "description": "Mock 2 from Captain Yu-Wong, then log every miss. Compare with Mock 1",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-23T20:15:00+05:30",
+  "end": "2026-12-23T20:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO 2018 MCQ (harder) + weak topics",
+  "start": "2026-12-24T07:00:00+05:30",
+  "end": "2026-12-24T09:00:00+05:30",
+  "description": "Do the 2018 IEO multiple-choice paper timed (60 min), check against the official solutions, then reread weak chapters",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Interest and finance on TI-Nspire (TVM solver)",
+  "start": "2026-12-24T09:30:00+05:30",
+  "end": "2026-12-24T11:00:00+05:30",
+  "description": "Compound interest, annuities, depreciation; practise the TI-Nspire finance solver, check by hand",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Math: problem solving and data analysis",
+  "start": "2026-12-24T11:15:00+05:30",
+  "end": "2026-12-24T12:00:00+05:30",
+  "description": "Khan Academy SAT, Problem solving and data analysis, 15 questions",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: discussion",
+  "start": "2026-12-24T14:00:00+05:30",
+  "end": "2026-12-24T15:30:00+05:30",
+  "description": "Write the discussion: what it means, limits, policy takeaway",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-24T19:30:00+05:30",
+  "end": "2026-12-24T20:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-24T20:15:00+05:30",
+  "end": "2026-12-24T20:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Higher-order questions",
+  "start": "2026-12-25T08:00:00+05:30",
+  "end": "2026-12-25T09:30:00+05:30",
+  "description": "Do the data/graph-interpretation questions in the 2018 solutions; they break ties in Round 1",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Functions: transformations, composite, inverse",
+  "start": "2026-12-25T10:00:00+05:30",
+  "end": "2026-12-25T11:30:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "Paper: Fiscal paper: introduction",
+  "start": "2026-12-25T14:00:00+05:30",
+  "end": "2026-12-25T15:00:00+05:30",
+  "description": "Write the introduction (300 words): question, why it matters, what you find",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: Flashcards",
+  "start": "2026-12-25T19:30:00+05:30",
+  "end": "2026-12-25T20:00:00+05:30",
+  "description": "Formulas and abbreviations from the notes pack",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Past IEO MCQs",
+  "start": "2026-12-26T07:00:00+05:30",
+  "end": "2026-12-26T08:30:00+05:30",
+  "description": "20 MCQs from a past year on the IEO Prepare page, timed 30 min, then review; add misses to the error log",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Timed mixed paper (60 min) + mark",
+  "start": "2026-12-26T09:30:00+05:30",
+  "end": "2026-12-26T11:00:00+05:30",
+  "description": "Past paper or Revision Village mixed set, no notes; mark it and log errors by cause",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: SAT practice test 2",
+  "start": "2026-12-26T11:30:00+05:30",
+  "end": "2026-12-26T14:00:00+05:30",
+  "description": "Bluebook practice test 2, timed. Compare with test 1",
+  "colorId": "6"
+ },
+ {
+  "summary": "Abstract: Iran data-file abstract: draft",
+  "start": "2026-12-26T16:30:00+05:30",
+  "end": "2026-12-26T17:30:00+05:30",
+  "description": "Write the 250-word abstract; list the 3 charts you will show",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: MOCK 3 (45 MCQs, 60 min)",
+  "start": "2026-12-27T07:00:00+05:30",
+  "end": "2026-12-27T08:15:00+05:30",
+  "description": "Mock 3 from Captain Yu-Wong; blank unless you can cut to 2 options",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Mock 3 review",
+  "start": "2026-12-27T08:30:00+05:30",
+  "end": "2026-12-27T09:30:00+05:30",
+  "description": "Log every miss; list the 3 weakest topics",
+  "colorId": "4"
+ },
+ {
+  "summary": "Plan: Weekly review",
+  "start": "2026-12-27T10:00:00+05:30",
+  "end": "2026-12-27T11:00:00+05:30",
+  "description": "Update the error logs and plan the week; check HSJAR and John Locke pages",
+  "colorId": "8"
+ },
+ {
+  "summary": "Rest: Half-day off",
+  "start": "2026-12-27T13:00:00+05:30",
+  "end": "2026-12-27T22:45:00+05:30",
+  "description": "No study"
+ },
+ {
+  "summary": "IEO: Repair weak topic 1 (from Mock 3)",
+  "start": "2026-12-28T07:00:00+05:30",
+  "end": "2026-12-28T08:30:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong; 15 fresh MCQs on it",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Trigonometry: identities and equations",
+  "start": "2026-12-28T09:30:00+05:30",
+  "end": "2026-12-28T11:00:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Review SAT test 2",
+  "start": "2026-12-28T11:15:00+05:30",
+  "end": "2026-12-28T12:15:00+05:30",
+  "description": "Bluebook review; add the rules you missed to your SAT sheet",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: conclusion and abstract",
+  "start": "2026-12-28T14:00:00+05:30",
+  "end": "2026-12-28T15:30:00+05:30",
+  "description": "Write the conclusion (200 words) and the 150-word abstract",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Build the school outreach list",
+  "start": "2026-12-28T16:30:00+05:30",
+  "end": "2026-12-28T17:30:00+05:30",
+  "description": "20 schools: name, principal or coordinator email, one line on why it fits",
+  "colorId": "8"
+ },
+ {
+  "summary": "⚛️ Physics: Tuition",
+  "start": "2026-12-28T19:00:00+05:30",
+  "end": "2026-12-28T19:30:00+05:30",
+  "description": "Fixed Monday commitment, 19:00–19:30 so it does not overlap the existing “Jhanvi” event (19:30–20:30). If tuition runs longer, adjust in person.",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-28T20:30:00+05:30",
+  "end": "2026-12-28T21:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Korean: TOPIK vocab and grammar",
+  "start": "2026-12-28T21:15:00+05:30",
+  "end": "2026-12-28T21:45:00+05:30",
+  "description": "20 new words plus 10 min of listening from your TOPIK plan (TOPIK exam is Jul 11, 2027)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Repair weak topic 2",
+  "start": "2026-12-29T07:00:00+05:30",
+  "end": "2026-12-29T08:30:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong; 15 fresh MCQs on it",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Proof by induction (Paper 3 style)",
+  "start": "2026-12-29T09:30:00+05:30",
+  "end": "2026-12-29T11:00:00+05:30",
+  "description": "Do 2 induction proofs, then one Paper 3 style investigation from Captain Yu-Wong's earlier practice",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Math: weakest domain from test 2",
+  "start": "2026-12-29T11:15:00+05:30",
+  "end": "2026-12-29T12:00:00+05:30",
+  "description": "Khan Academy SAT, 15 questions on your weakest domain",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: read-through",
+  "start": "2026-12-29T14:00:00+05:30",
+  "end": "2026-12-29T15:30:00+05:30",
+  "description": "Read the whole draft aloud; cut anything not tied to your claims",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Send the outreach emails",
+  "start": "2026-12-29T16:30:00+05:30",
+  "end": "2026-12-29T17:30:00+05:30",
+  "description": "Send a short intro and the link to the 20 schools (you send them from your own email)",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-29T19:30:00+05:30",
+  "end": "2026-12-29T20:15:00+05:30",
+  "description": "Redo wrong MCQs; flashcards",
+  "colorId": "4"
+ },
+ {
+  "summary": "Substack: Draft one post",
+  "start": "2026-12-29T20:15:00+05:30",
+  "end": "2026-12-29T21:15:00+05:30",
+  "description": "Pick one thing from the fiscal paper or IEO and turn it into a 600-word post",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Statistics and finance mini-mock",
+  "start": "2026-12-30T07:00:00+05:30",
+  "end": "2026-12-30T08:30:00+05:30",
+  "description": "IEO notes pack from Captain Yu-Wong; 25 MCQs on statistics, ratios, personal finance, timed 35 min",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Next topic on your tutor's list",
+  "start": "2026-12-30T09:30:00+05:30",
+  "end": "2026-12-30T11:00:00+05:30",
+  "description": "If differentiation has been covered, do basics (power rule, tangents); otherwise redo the weakest topic",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: Reading and Writing: weakest domain",
+  "start": "2026-12-30T11:15:00+05:30",
+  "end": "2026-12-30T12:00:00+05:30",
+  "description": "Khan Academy SAT, 15 questions",
+  "colorId": "6"
+ },
+ {
+  "summary": "Paper: Fiscal paper: figures and references",
+  "start": "2026-12-30T14:00:00+05:30",
+  "end": "2026-12-30T15:30:00+05:30",
+  "description": "Clean the charts, number them, finish references in one style",
+  "colorId": "6"
+ },
+ {
+  "summary": "SchoolFind360: Follow up and fix what testers found",
+  "start": "2026-12-30T16:30:00+05:30",
+  "end": "2026-12-30T17:15:00+05:30",
+  "description": "Fix the top 3 feedback items",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: IEO error log + flashcards",
+  "start": "2026-12-30T19:30:00+05:30",
+  "end": "2026-12-30T20:15:00+05:30",
+  "description": "Re-do today's wrong MCQs from the error log; flashcards for formulas and abbreviations in the notes pack (cheat-sheet page at the end)",
+  "colorId": "4"
+ },
+ {
+  "summary": "Teaching evidence: School letter template and tracking sheet",
+  "start": "2026-12-30T20:15:00+05:30",
+  "end": "2026-12-30T21:00:00+05:30",
+  "description": "One-paragraph letter each school can stamp: sessions held, students reached, your role. Tracking sheet: school, session date, students, pre/post score",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: MOCK 4 (45 MCQs, 60 min)",
+  "start": "2026-12-31T07:00:00+05:30",
+  "end": "2026-12-31T08:15:00+05:30",
+  "description": "Mock 4 from Captain Yu-Wong; leave unsure ones blank",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Mock 4 review",
+  "start": "2026-12-31T08:30:00+05:30",
+  "end": "2026-12-31T09:30:00+05:30",
+  "description": "Log misses. Is the score above Mock 1 and 2?",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Mixed error log redo",
+  "start": "2026-12-31T10:00:00+05:30",
+  "end": "2026-12-31T11:30:00+05:30",
+  "description": "Redo every question in your math error log from this break without notes",
+  "colorId": "4"
+ },
+ {
+  "summary": "Paper: Fiscal paper: edit pass",
+  "start": "2026-12-31T14:00:00+05:30",
+  "end": "2026-12-31T15:30:00+05:30",
+  "description": "Second edit: sentence-level cleaning, check every number against the source",
+  "colorId": "6"
+ },
+ {
+  "summary": "Plan: Look back on the year",
+  "start": "2026-12-31T17:00:00+05:30",
+  "end": "2026-12-31T18:00:00+05:30",
+  "description": "Write 5 lines: what moved, what did not, what you will do first on Jan 4. Then off for the evening",
+  "colorId": "8"
+ },
+ {
+  "summary": "IEO: Formulas and abbreviations",
+  "start": "2027-01-01T08:00:00+05:30",
+  "end": "2027-01-01T09:00:00+05:30",
+  "description": "Notes pack cheat-sheet page; write it from memory, then check",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Math error log redo, part 2",
+  "start": "2027-01-01T10:00:00+05:30",
+  "end": "2027-01-01T11:00:00+05:30",
+  "description": "Redo any question you got wrong twice",
+  "colorId": "4"
+ },
+ {
+  "summary": "Abstract: Iran data-file abstract: second draft",
+  "start": "2027-01-01T16:30:00+05:30",
+  "end": "2027-01-01T17:30:00+05:30",
+  "description": "Tighten the abstract, add 1 chart, ask: what would a skeptical reader attack?",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: Flashcards",
+  "start": "2027-01-01T19:30:00+05:30",
+  "end": "2027-01-01T20:00:00+05:30",
+  "description": "Weak-topic flashcards",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: MOCK 5 (45 MCQs, 60 min)",
+  "start": "2027-01-02T07:00:00+05:30",
+  "end": "2027-01-02T08:15:00+05:30",
+  "description": "Mock 5 from Captain Yu-Wong. This is your readiness check",
+  "colorId": "4"
+ },
+ {
+  "summary": "IEO: Mock 5 review",
+  "start": "2027-01-02T08:30:00+05:30",
+  "end": "2027-01-02T09:30:00+05:30",
+  "description": "Log misses; read the notes-pack chapters for any topic below 70%",
+  "colorId": "4"
+ },
+ {
+  "summary": "Math HL: Timed Paper 2 style set (90 min)",
+  "start": "2027-01-02T10:00:00+05:30",
+  "end": "2027-01-02T11:30:00+05:30",
+  "description": "Revision Village AA HL questionbank (Paper 1 and 2 style), TI-Nspire for checks",
+  "colorId": "4"
+ },
+ {
+  "summary": "Paper: Fiscal paper: proofread and format",
+  "start": "2027-01-02T14:30:00+05:30",
+  "end": "2027-01-02T16:00:00+05:30",
+  "description": "Format to HSJAR's guidelines; send to a teacher or tutor for one read",
+  "colorId": "6"
+ },
+ {
+  "summary": "IEO: Cheat sheet",
+  "start": "2027-01-02T19:30:00+05:30",
+  "end": "2027-01-02T20:15:00+05:30",
+  "description": "One-page cheat sheet, read twice",
+  "colorId": "4"
+ },
+ {
+  "summary": "SAT: SAT practice test 3",
+  "start": "2027-01-03T09:00:00+05:30",
+  "end": "2027-01-03T11:30:00+05:30",
+  "description": "Bluebook practice test 3, timed. Compare with tests 1 and 2",
+  "colorId": "6"
+ },
+ {
+  "summary": "SAT: Review SAT test 3",
+  "start": "2027-01-03T11:45:00+05:30",
+  "end": "2027-01-03T12:30:00+05:30",
+  "description": "List the 3 rules you keep missing",
+  "colorId": "6"
+ },
+ {
+  "summary": "Rest: Half-day off",
+  "start": "2027-01-03T13:00:00+05:30",
+  "end": "2027-01-03T22:45:00+05:30",
+  "description": "No study. School starts again; pack for Monday"
+ }
+]
