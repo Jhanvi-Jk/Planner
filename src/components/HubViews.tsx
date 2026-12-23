@@ -148,37 +148,6 @@ function SuggestionCard({
   );
 }
 
-export function CollegeRail({
-  suggestions,
-  today,
-  run,
-  openPreview,
-}: {
-  suggestions: HubBoot["suggestions"];
-  today: string;
-  run: Run;
-  openPreview: (kind: string, extra?: Record<string, unknown>) => Promise<void>;
-}) {
-  return (
-    <aside className="college-rail" data-testid="college-rail">
-      <h2>Yonsei profile ideas</h2>
-      <p className="small">Built for Yonsei UIC Economics, Fall 2028. Add one only when you have room.</p>
-      <div className="stack">
-        {suggestions.map((item) => (
-          <SuggestionCard
-            key={item.id}
-            item={item}
-            today={today}
-            run={run}
-            openPreview={openPreview}
-            scheduleId={`suggest-${item.id}`}
-          />
-        ))}
-      </div>
-    </aside>
-  );
-}
-
 export function MiniCalendar({
   today,
   blocks,
@@ -302,12 +271,13 @@ export function MissionHeader({ today, milestones }: { today: string; milestones
   ];
   return (
     <section className="mission-header" data-testid="mission-header">
-      <p className="mission-kicker">Target: Yonsei UIC Economics · Fall 2028 · No Plan B</p>
+      <p className="mission-kicker">Target: Yonsei UIC Economics · Fall 2028</p>
       <div className="mission-counts">
         {wanted.map((item) => {
           const milestone = milestones.find((row) => row.id === item.id);
           if (!milestone) return null;
           const days = daysUntil(milestone.date, today);
+          if (days < 0) return null;
           return (
             <span className="mission-count" key={item.id} data-testid={`countdown-${item.id}`}>
               {item.label} · {days === 0 ? "today" : `${days}d`}
