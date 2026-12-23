@@ -18,14 +18,13 @@ import {
   weekDates,
 } from "@/lib/time";
 import type { Block, Commitment, PlanChange, PlanPreview, Tiredness } from "@/lib/types";
-import { CollegeBoost, CollegeGuidance, PriorityCheckin, type Boost, type CollegeBoot } from "@/components/CollegeGuidance";
+import { CollegeBoost, CollegeGuidance, type Boost, type CollegeBoot } from "@/components/CollegeGuidance";
+import { StartNow } from "@/components/StartNow";
 import { CompetitionsView } from "@/components/CompetitionsView";
 import {
   CollegeNotesCard,
-  CollegeRail,
   CollegeStickies,
   ErrorBookView,
-  GradesChart,
   InboxiaPanel,
   MiniCalendar,
   MissionHeader,
@@ -112,7 +111,6 @@ export function PlannerApp({ view }: { view: View }) {
   const [weekMonday, setWeekMonday] = useState(() => mondayOf("2026-12-19"));
   const [brain, setBrain] = useState("");
   const [listening, setListening] = useState(false);
-  const [showDone, setShowDone] = useState(false);
   const [taskText, setTaskText] = useState("");
   const [popover, setPopover] = useState<{ block: Block; x: number; y: number } | null>(null);
   const [topDraft, setTopDraft] = useState<Record<string, string>>({});
@@ -201,22 +199,19 @@ export function PlannerApp({ view }: { view: View }) {
   if (error) return <main className="main"><p>{error}</p></main>;
   if (!boot) return <main className="main"><p>Opening your planner…</p></main>;
 
-  const nextMilestone = boot.milestones
-    .map((m) => ({ ...m, days: daysUntil(m.date, boot.today) }))
-    .filter((m) => m.days >= 0)
-    .sort((a, b) => a.days - b.days)[0];
-
   return (
     <div className="app-shell">
       <aside className="sidebar">
         <p className="brand">Jhanvi</p>
-        <p className="brand-sub">Yonsei UIC Economics · Fall 2028 · No Plan B</p>
+        <p className="brand-sub">One small step at a time</p>
+        <nav className="nav-list" aria-label="Main">
         {NAV.map((item) => (
           <Link key={item.view} href={item.href} className={`nav-btn ${view === item.view ? "active" : ""}`} data-testid={item.testId}>
             <span aria-hidden="true">{item.icon}</span>
             {item.label}
           </Link>
         ))}
+        </nav>
         <button
           className="btn secondary"
           data-testid="theme-toggle"
@@ -231,7 +226,7 @@ export function PlannerApp({ view }: { view: View }) {
         <SidebarTodo todos={boot.sidebarTodos} run={run} />
       </aside>
       <main className="main">
-        <MissionHeader today={boot.today} milestones={boot.milestones} />
+        {view === "college" && <MissionHeader today={boot.today} milestones={boot.milestones} />}
         {view !== "today" && <header className="topbar">
           <div>
             <h1 className="hello">{greetingFor(boot.hour)}, {boot.displayName}</h1>
@@ -240,15 +235,12 @@ export function PlannerApp({ view }: { view: View }) {
           <span className="status-pill" data-testid="milestone-pill">
             {boot.weather.place}
             {boot.weather.temperature !== null ? ` · ${boot.weather.temperature}°C` : ""}
-            {nextMilestone ? ` · ${nextMilestone.title} ${nextMilestone.days === 0 ? "today" : `in ${nextMilestone.days}d`}` : ""}
           </span>
         </header>}
 
         {view === "today" && (
           <TodayView
             boot={boot}
-            showDone={showDone}
-            setShowDone={setShowDone}
             taskText={taskText}
             setTaskText={setTaskText}
             run={run}
@@ -329,11 +321,9 @@ export function PlannerApp({ view }: { view: View }) {
 }
 
 function TodayView({
-  boot, showDone, setShowDone, taskText, setTaskText, run, openPreview, topDraft, setTopDraft,
+  boot, taskText, setTaskText, run, openPreview, topDraft, setTopDraft,
 }: {
   boot: Boot;
-  showDone: boolean;
-  setShowDone: (v: boolean) => void;
   taskText: string;
   setTaskText: (v: string) => void;
   run: (action: () => Promise<void>) => Promise<void>;
@@ -342,10 +332,6 @@ function TodayView({
   setTopDraft: (v: Record<string, string>) => void;
 }) {
   const todays = boot.blocks.filter((b) => columnDateFor(b.start) === boot.today).sort((a, b) => a.start.localeCompare(b.start));
-  const now = new Date(boot.now);
-  const current = todays.find((block) => new Date(block.start) <= now && new Date(block.end) > now && !block.completed);
-  const upcoming = todays.find((block) => new Date(block.start) > now && !block.completed);
-  const focus = current ?? upcoming ?? todays.find((block) => !block.completed) ?? null;
   const top = [1, 2, 3].map((position) => boot.top3.find((item) => item.day === boot.today && item.position === position) ?? {
     id: `top3_${boot.today}_${position}`,
     day: boot.today,
@@ -354,43 +340,43 @@ function TodayView({
     done: false,
   });
   const dueToday = boot.assignments.filter((item) => item.dueOn === boot.today && item.status !== "completed");
-  const taskCount = todays.filter((block) => !block.completed).length + dueToday.length;
-  const [focusOpen, setFocusOpen] = useState(false);
-  void showDone;
-  void setShowDone;
 
   async function saveTop(next: typeof top) {
     await api("/api/top3", "PUT", { day: boot.today, items: next });
   }
 
   return (
-    <div className="with-rail">
-    <div className="today-board" data-testid="bento-overview">
-        <section className="card bento-hero" data-testid="hero-card">
-          <div className="hero-split">
-            <div>
-              <h1 className="hello">{greetingFor(boot.hour)}, {boot.displayName}</h1>
-              <p className="subtle">{formatLongDay(boot.today)} · Asia/Kolkata</p>
-              <p data-testid="today-task-count">You have {taskCount} {taskCount === 1 ? "task" : "tasks"} for today</p>
-              <span className="status-pill" data-testid="milestone-pill">
-                {boot.weather.place}
-                {boot.weather.temperature !== null ? ` · ${boot.weather.temperature}°C` : ""}
-                {boot.milestones.filter((m) => daysUntil(m.date, boot.today) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0]
-                  ? ` · ${boot.milestones.filter((m) => daysUntil(m.date, boot.today) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0].title}`
-                  : ""}
-              </span>
-            </div>
-            <MiniCalendar
-              today={boot.today}
-              blocks={boot.blocks}
-              onPick={(date) => { window.location.href = `/week?day=${date}&mode=week`; }}
-            />
-          </div>
-        </section>
+    <div className="today-simple" data-testid="today-simple">
+      <header>
+        <h1 className="hello">{greetingFor(boot.hour)}, {boot.displayName}</h1>
+        <p className="subtle">{formatLongDay(boot.today)}</p>
+      </header>
+      <StartNow
+        blocks={todays}
+        today={boot.today}
+        due={dueToday}
+        onDone={({ id, kind }) => run(async () => {
+          if (kind === "block") await api("/api/blocks", "PATCH", { id, completed: true });
+          else await api("/api/assignments", "PATCH", { id, status: "completed" });
+        })}
+      />
+      <details className="show-more" data-testid="show-more">
+        <summary>Show more</summary>
       <div className="today-columns">
       <div className="today-col">
+        <section className="card">
+          <h2>Today&apos;s timeline</h2>
+          <div className="timeline" data-testid="today-timeline">
+            {todays.length === 0 && <p className="muted">No blocks today.</p>}
+            {todays.map((block) => (
+              <TodayBlock key={block.id} block={block} run={run} boost={boot.college.boosts[block.id] ?? null} />
+            ))}
+          </div>
+        </section>
+      </div>
+      <div className="today-col">
         <section className="card bento-side" data-testid="today-tasks-card">
-          <h2>Top 3 and today&apos;s tasks</h2>
+          <h2>Top 3</h2>
           <div className="stack">
             {top.map((item, index) => (
               <label className="checkline" key={item.id}>
@@ -424,12 +410,6 @@ function TodayView({
                 <span className="small muted">{item.subject}</span>
               </div>
             ))}
-            {todays.filter((block) => !block.completed).slice(0, 4).map((block) => (
-              <div className="row" key={block.id}>
-                <span className="subject-dot" />
-                <span>{formatTime(block.start)} · {block.summary}</span>
-              </div>
-            ))}
           </div>
           <form
             className="row"
@@ -447,38 +427,19 @@ function TodayView({
             <button className="btn" data-testid="add-task">+ Add</button>
           </form>
         </section>
-        <section className="card focus-card" data-testid="right-now">
-          <p className="small muted">{current ? "Right now" : "Up next"}</p>
-          {focus ? (
-            <>
-              <h2>{focus.summary}</h2>
-              <p>{formatTime(focus.start)}–{formatTime(focus.end)} IST · {blockSource(focus)}</p>
-              <div className="row">
-                <button className="btn secondary" data-testid="focus-start" onClick={() => setFocusOpen(true)}>Start</button>
-                <button
-                  className="btn"
-                  data-testid="focus-done"
-                  onClick={() => run(() => api("/api/blocks", "PATCH", { id: focus.id, completed: true }).then(() => undefined))}
-                >
-                  Done
-                </button>
-              </div>
-              {focusOpen && <p className="small">{focus.description || "No notes on this block."}</p>}
-              {focusOpen && <CollegeBoost boost={boot.college.boosts[focus.id] ?? null} />}
-            </>
-          ) : (
-            <p>Nothing left on today’s timeline. Rest is allowed.</p>
-          )}
-        </section>
         <section className="card">
-          <h2>Today&apos;s timeline</h2>
-          <div className="timeline" data-testid="today-timeline">
-            {todays.length === 0 && <p className="muted">No blocks today.</p>}
-            {todays.map((block) => (
-              <TodayBlock key={block.id} block={block} run={run} boost={boot.college.boosts[block.id] ?? null} />
+          <h2>One-tap tiredness check-in</h2>
+          <p className="muted small">Low, medium, or high. You will see a before/after preview before anything moves.</p>
+          <div className="tired-bar">
+            {(["low", "medium", "high"] as Tiredness[]).map((level) => (
+              <button key={level} className="btn secondary" data-testid={`tired-${level}`} onClick={() => openPreview("tiredness", { level })}>
+                {level === "low" ? "Low" : level === "medium" ? "Medium" : "High"}
+              </button>
             ))}
           </div>
         </section>
+        <Pomodoro tasks={[...top.map((item) => item.text).filter(Boolean), ...todays.map((block) => block.summary)]} />
+        <TopikMini boot={boot} run={run} />
         <section className="card rhythm-card" data-testid="daily-rhythm">
           <div className="row" style={{ justifyContent: "space-between" }}>
             <h2>Daily Rhythm</h2>
@@ -491,32 +452,16 @@ function TodayView({
             <button className="btn secondary" data-testid="add-half-liter" onClick={() => run(() => api("/api/rhythm", "POST", { glasses: boot.rhythm.glasses + 2, liters: boot.rhythm.liters + 0.5 }).then(() => undefined))}>+ 0.5L</button>
           </div>
         </section>
-      </div>
-      <div className="today-col">
-        <ReadinessRing readiness={boot.readiness} />
-        <GradesChart scores={boot.scores} />
-        <Pomodoro tasks={[...top.map((item) => item.text).filter(Boolean), ...todays.map((block) => block.summary)]} />
-        <TopikMini boot={boot} run={run} />
         <section className="card">
-          <h2>One-tap tiredness check-in</h2>
-          <p className="muted small">Low, medium, or high. You will see a before/after preview before anything moves.</p>
-          <div className="tired-bar">
-            {(["low", "medium", "high"] as Tiredness[]).map((level) => (
-              <button key={level} className="btn secondary" data-testid={`tired-${level}`} onClick={() => openPreview("tiredness", { level })}>
-                {level === "low" ? "Low" : level === "medium" ? "Medium" : "High"}
-              </button>
-            ))}
-          </div>
+            <MiniCalendar
+              today={boot.today}
+              blocks={boot.blocks}
+              onPick={(date) => { window.location.href = `/week?day=${date}&mode=week`; }}
+            />
         </section>
-        <PriorityCheckin
-          nudges={boot.college.nudges.filter((nudge) => nudge.id !== "sleep")}
-          onRepair={() => openPreview("math-repair")}
-          onJump={(pillarId) => { window.location.href = pillarId ? `/college?tab=pillars#pillar-${pillarId}` : "/college"; }}
-        />
       </div>
       </div>
-    </div>
-    <CollegeRail suggestions={boot.suggestions} today={boot.today} run={run} openPreview={openPreview} />
+      </details>
     </div>
   );
 }
