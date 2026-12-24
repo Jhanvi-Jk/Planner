@@ -786,6 +786,9 @@ textarea { min-height: 120px; resize: vertical; }
 .start-step { font-size: 18px; line-height: 1.45; }
 .start-button { width: 100%; min-height: 60px; margin: 8px 0 14px; font-size: 20px; font-weight: 700; }
 .start-time { margin: 12px 0; font-size: 64px; line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--plum); }
+.start-now.memory-check { padding: 18px 28px; }
+.memory-line { justify-content: space-between; }
+.remember-close { margin-top: 14px; }
 .show-more > summary { width: fit-content; min-height: 40px; margin: 0 auto; padding: 8px 14px; cursor: pointer; color: var(--muted); }
 .show-more[open] > summary { margin-bottom: 16px; }
 

@@ -1,4 +1,5 @@
 import { sql } from "./db";
+import type { MemoryReview } from "./memory";
 import type { Scope } from "./types";
 
 function num(value: unknown): number {
@@ -331,4 +332,37 @@ export async function saveCollegeNotes(scope: Scope, statementProgress: number, 
      on conflict (owner_sub, stage) do update set statement_progress=excluded.statement_progress, interview_notes=excluded.interview_notes`,
     [scope.sub, scope.stage, statementProgress, interviewNotes],
   );
+}
+
+export async function listReviews(scope: Scope): Promise<MemoryReview[]> {
+  // Cast to text: a driver Date would shift the day in some server time zones.
+  const rows = await sql<Record<string, unknown>>(
+    "select id, subject, topic, question, answer, step, due_on::text as due_on from memory_reviews where owner_sub=$1 and stage=$2 order by created_at, id",
+    [scope.sub, scope.stage],
+  );
+  return rows.map((r) => ({
+    id: String(r.id),
+    subject: String(r.subject),
+    topic: String(r.topic),
+    question: String(r.question),
+    answer: String(r.answer),
+    step: num(r.step),
+    dueOn: day(r.due_on),
+  }));
+}
+
+export async function insertReview(scope: Scope, review: MemoryReview) {
+  await sql(
+    `insert into memory_reviews (id, owner_sub, stage, subject, topic, question, answer, step, due_on)
+     values ($1,$2,$3,$4,$5,$6,$7,$8,$9)`,
+    [review.id, scope.sub, scope.stage, review.subject, review.topic, review.question, review.answer, review.step, review.dueOn],
+  );
+}
+
+export async function updateReviewSchedule(scope: Scope, id: string, step: number, dueOn: string | null) {
+  await sql("update memory_reviews set step=$4, due_on=$5 where owner_sub=$1 and stage=$2 and id=$3", [scope.sub, scope.stage, id, step, dueOn]);
+}
+
+export async function deleteReview(scope: Scope, id: string) {
+  await sql("delete from memory_reviews where owner_sub=$1 and stage=$2 and id=$3", [scope.sub, scope.stage, id]);
 }

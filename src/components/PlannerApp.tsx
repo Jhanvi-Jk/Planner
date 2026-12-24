@@ -19,6 +19,7 @@ import {
 } from "@/lib/time";
 import type { Block, Commitment, PlanChange, PlanPreview, Tiredness } from "@/lib/types";
 import { CollegeBoost, CollegeGuidance, type Boost, type CollegeBoot } from "@/components/CollegeGuidance";
+import { MemoryCheck, type MemoryActions } from "@/components/Memory";
 import { StartNow } from "@/components/StartNow";
 import { CompetitionsView } from "@/components/CompetitionsView";
 import {
@@ -178,14 +179,27 @@ export function PlannerApp({ view }: { view: View }) {
     window.setTimeout(() => setToast(""), 3200);
   }
 
-  async function run(action: () => Promise<void>) {
+  async function save(action: () => Promise<unknown>): Promise<boolean> {
     try {
       await action();
-      await reload();
     } catch (err) {
       flash(err instanceof Error ? err.message : "Something went wrong");
+      return false;
     }
+    // The change is saved even if this refresh fails, so do not ask for it again.
+    await reload().catch(() => flash("Saved. Reload the page to see the change."));
+    return true;
   }
+
+  async function run(action: () => Promise<void>) {
+    await save(action);
+  }
+
+  const memory: MemoryActions = {
+    add: (question) => save(() => api("/api/reviews", "POST", question)),
+    grade: (id, remembered) => save(() => api("/api/reviews", "PATCH", { id, remembered })),
+    remove: (id) => save(() => api("/api/reviews", "DELETE", { id })),
+  };
 
   async function openPreview(kind: string, extra: Record<string, unknown> = {}) {
     try {
@@ -244,6 +258,8 @@ export function PlannerApp({ view }: { view: View }) {
             taskText={taskText}
             setTaskText={setTaskText}
             run={run}
+            save={save}
+            memory={memory}
             openPreview={openPreview}
             topDraft={topDraft}
             setTopDraft={setTopDraft}
@@ -271,7 +287,7 @@ export function PlannerApp({ view }: { view: View }) {
         {view === "projects" && <InboxiaPanel boot={boot} run={run} />}
         {view === "errors" && <ErrorBookView boot={boot} run={run} openPreview={openPreview} />}
         {view === "tasks" && <TasksView boot={boot} run={run} />}
-        {view === "subjects" && <SubjectsView boot={boot} run={run} openPreview={openPreview} />}
+        {view === "subjects" && <SubjectsView boot={boot} run={run} memory={memory} openPreview={openPreview} />}
         {view === "competitions" && (
           <CompetitionsView
             today={boot.today}
@@ -321,12 +337,14 @@ export function PlannerApp({ view }: { view: View }) {
 }
 
 function TodayView({
-  boot, taskText, setTaskText, run, openPreview, topDraft, setTopDraft,
+  boot, taskText, setTaskText, run, save, memory, openPreview, topDraft, setTopDraft,
 }: {
   boot: Boot;
   taskText: string;
   setTaskText: (v: string) => void;
   run: (action: () => Promise<void>) => Promise<void>;
+  save: (action: () => Promise<unknown>) => Promise<boolean>;
+  memory: MemoryActions;
   openPreview: (kind: string, extra?: Record<string, unknown>) => Promise<void>;
   topDraft: Record<string, string>;
   setTopDraft: (v: Record<string, string>) => void;
@@ -355,10 +373,11 @@ function TodayView({
         blocks={todays}
         today={boot.today}
         due={dueToday}
-        onDone={({ id, kind }) => run(async () => {
-          if (kind === "block") await api("/api/blocks", "PATCH", { id, completed: true });
-          else await api("/api/assignments", "PATCH", { id, status: "completed" });
-        })}
+        onDone={({ id, kind }) => save(() => kind === "block"
+          ? api("/api/blocks", "PATCH", { id, completed: true })
+          : api("/api/assignments", "PATCH", { id, status: "completed" }))}
+        onRemember={memory.add}
+        idleExtra={<MemoryCheck reviews={boot.reviews} today={boot.today} onGrade={memory.grade} />}
       />
       <details className="show-more" data-testid="show-more">
         <summary>Show more</summary>

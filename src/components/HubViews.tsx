@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { MemoryPanel, type MemoryActions } from "@/components/Memory";
+import type { MemoryReview } from "@/lib/memory";
 import { daysUntil, formatDayLabel, formatTime } from "@/lib/time";
 
 export type HubBoot = {
@@ -34,6 +36,7 @@ export type HubBoot = {
   }[];
   topics: { id: string; subject: string; topic: string; done: boolean; weak: boolean }[];
   resources: { id: string; subject: string; title: string; href: string }[];
+  reviews: MemoryReview[];
   stickies: { id: string; text: string; color: string }[];
   inboxiaSessions: { id: string; title: string; start: string | null; end: string | null; dueOn: string | null; kind: string; emailNote: string }[];
   topikProgress: { words: number; grammar: number; sentences: number };
@@ -641,7 +644,7 @@ export function TasksView({ boot, run }: { boot: HubBoot; run: Run }) {
 
 const SUBJECTS = ["Math AA HL", "Physics HL", "Econ HL", "CS SL", "English SL", "French ab initio", "SAT", "IEO", "TOPIK"];
 
-export function SubjectsView({ boot, run, openPreview }: { boot: HubBoot; run: Run; openPreview: (kind: string) => Promise<void> }) {
+export function SubjectsView({ boot, run, memory, openPreview }: { boot: HubBoot; run: Run; memory: MemoryActions; openPreview: (kind: string) => Promise<void> }) {
   const [subject, setSubject] = useState(SUBJECTS[0]);
   const [score, setScore] = useState("");
   const [maxScore, setMaxScore] = useState("50");
@@ -707,6 +710,7 @@ export function SubjectsView({ boot, run, openPreview }: { boot: HubBoot; run: R
           ))}
         </div>
       </section>
+      <MemoryPanel subject={subject} reviews={boot.reviews} today={boot.today} actions={memory} />
       <section className="card">
         <h2>Mock and test scores</h2>
         <form

@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
+import { RememberPrompt, type MemoryActions } from "@/components/Memory";
 import { firstStep, focusQueue, type DueTask, type FocusPick } from "@/lib/focus";
+import { studySubject } from "@/lib/memory";
 import { formatTime } from "@/lib/time";
 import type { Block } from "@/lib/types";
 
@@ -46,7 +48,17 @@ function timing({ state, start }: FocusPick): string {
   return "This is the right time to start.";
 }
 
-export function StartNow({ blocks, due, today, onDone }: { blocks: Block[]; due: DueTask[]; today: string; onDone: (target: Target) => Promise<void> }) {
+export function StartNow({ blocks, due, today, onDone, onRemember, idleExtra }: {
+  blocks: Block[];
+  due: DueTask[];
+  today: string;
+  /** Resolves to false when the save failed. */
+  onDone: (target: Target) => Promise<boolean>;
+  onRemember: MemoryActions["add"];
+  /** Shown under the task only when no timer is running. */
+  idleExtra: ReactNode;
+}) {
+  const [remember, setRemember] = useState<{ subject: string; topic: string } | null>(null);
   const [now, setNow] = useState(() => Date.now());
   const [session, setSession] = useState<Session | null>(readSession);
   const [starts, setStarts] = useState(() => readStarts(today));
@@ -78,10 +90,13 @@ export function StartNow({ blocks, due, today, onDone }: { blocks: Block[]; due:
 
   async function finish(target: Target) {
     setSaving(true);
-    await onDone(target);
+    const ok = await onDone(target);
     setSaving(false);
+    if (!ok) return;
     setChosenId(null);
     stop();
+    const subject = studySubject(target.subject);
+    setRemember(subject ? { subject, topic: target.title } : null);
   }
 
   const queue = focusQueue(blocks, due, now);
@@ -90,6 +105,10 @@ export function StartNow({ blocks, due, today, onDone }: { blocks: Block[]; due:
       You started {starts} {starts === 1 ? "time" : "times"} today. Starting is the win.
     </p>
   );
+
+  if (remember) {
+    return <RememberPrompt {...remember} onAdd={onRemember} onClose={() => setRemember(null)} />;
+  }
 
   if (session) {
     const left = Math.max(0, Math.ceil((session.endsAt - now) / 1000));
@@ -131,27 +150,33 @@ export function StartNow({ blocks, due, today, onDone }: { blocks: Block[]; due:
   const pick = queue[index];
   if (!pick) {
     return (
-      <section className="card start-now" data-testid="right-now">
-        <h2>Nothing left to start today</h2>
-        <p className="muted">You can rest now.</p>
-        {startsLine}
-      </section>
+      <>
+        <section className="card start-now" data-testid="right-now">
+          <h2>Nothing left to start today</h2>
+          <p className="muted">You can rest now.</p>
+          {startsLine}
+        </section>
+        {idleExtra}
+      </>
     );
   }
 
   const behind = pick.state === "late" || pick.state === "missed";
   return (
-    <section className="card start-now" data-testid="right-now">
-      <p className="muted" data-testid="focus-timing">{timing(pick)}</p>
-      <h2>{pick.title}</h2>
-      <p className="start-step"><strong>First step:</strong> {firstStep(pick.subject)}</p>
-      <button className="btn start-button" data-testid="focus-start" onClick={() => begin(pick, 5, true)}>Start 5 minutes</button>
-      <div className="row">
-        {behind && <button className="btn secondary" data-testid="focus-short" onClick={() => begin(pick, 10, true)}>Do a 10-minute version</button>}
-        <button className="btn ghost" disabled={saving} data-testid="focus-done" onClick={() => finish(pick)}>Already done</button>
-        {queue.length > 1 && <button className="btn ghost" data-testid="focus-other" onClick={() => setChosenId(queue[(index + 1) % queue.length].id)}>Show a different task</button>}
-      </div>
-      {startsLine}
-    </section>
+    <>
+      <section className="card start-now" data-testid="right-now">
+        <p className="muted" data-testid="focus-timing">{timing(pick)}</p>
+        <h2>{pick.title}</h2>
+        <p className="start-step"><strong>First step:</strong> {firstStep(pick.subject)}</p>
+        <button className="btn start-button" data-testid="focus-start" onClick={() => begin(pick, 5, true)}>Start 5 minutes</button>
+        <div className="row">
+          {behind && <button className="btn secondary" data-testid="focus-short" onClick={() => begin(pick, 10, true)}>Do a 10-minute version</button>}
+          <button className="btn ghost" disabled={saving} data-testid="focus-done" onClick={() => finish(pick)}>Already done</button>
+          {queue.length > 1 && <button className="btn ghost" data-testid="focus-other" onClick={() => setChosenId(queue[(index + 1) % queue.length].id)}>Show a different task</button>}
+        </div>
+        {startsLine}
+      </section>
+      {idleExtra}
+    </>
   );
 }
