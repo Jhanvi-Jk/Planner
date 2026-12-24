@@ -61,11 +61,13 @@ import { listPillarSteps, listProofs, setPillarStepDone, updateProof } from "./r
 import { optionalBrainHints } from "./llm";
 import { istDate, istParts, atIst } from "./time";
 import { safeHttpUrl, redactMeetingSecrets } from "./safe-url";
+import { firstReviewOn, gradeReview, type MemoryReview } from "./memory";
 import { COLLEGE_SUGGESTIONS } from "./hub-content";
 import { COMPETITIONS, COMPETITION_STATUSES } from "./competitions";
 import {
   deleteAssignment,
   deleteResource,
+  deleteReview,
   deleteSidebarTodo,
   deleteSticky,
   getCollegeNotes,
@@ -74,17 +76,20 @@ import {
   getTheme,
   getTopikProgress,
   insertResource,
+  insertReview,
   insertSidebarTodo,
   listAssignments,
   listErrors,
   listInboxia,
   listResources,
+  listReviews,
   listSidebarTodos,
   listStickies,
   listTopics,
   saveCollegeNotes,
   saveTopikProgress,
   setTheme,
+  updateReviewSchedule,
   updateSidebarTodo,
   updateTopic,
   upsertAssignment,
@@ -164,6 +169,9 @@ export async function handleApi(request: Request, path: string[]): Promise<Respo
     if (route === "topics" && request.method === "PATCH") return patchTopic(scope, request);
     if (route === "resources" && request.method === "POST") return addResource(scope, request);
     if (route === "resources" && request.method === "DELETE") return removeResource(scope, request);
+    if (route === "reviews" && request.method === "POST") return addReview(scope, request);
+    if (route === "reviews" && request.method === "PATCH") return patchReview(scope, request);
+    if (route === "reviews" && request.method === "DELETE") return removeReview(scope, request);
     if (route === "stickies" && request.method === "POST") return addSticky(scope, request);
     if (route === "stickies" && request.method === "PATCH") return patchSticky(scope, request);
     if (route === "stickies" && request.method === "DELETE") return removeSticky(scope, request);
@@ -207,6 +215,7 @@ async function bootstrap(scope: Scope) {
     assignments: await listAssignments(scope),
     topics: await listTopics(scope),
     resources: await listResources(scope),
+    reviews: await listReviews(scope),
     stickies: await listStickies(scope),
     inboxiaSessions: await listInboxia(scope),
     topikProgress: await getTopikProgress(scope),
@@ -645,6 +654,43 @@ async function addResource(scope: Scope, request: Request) {
 async function removeResource(scope: Scope, request: Request) {
   const body = await readBody(request);
   await deleteResource(scope, str(body.id, 80));
+  return json({ ok: true });
+}
+
+async function addReview(scope: Scope, request: Request) {
+  const body = await readBody(request);
+  const question = str(body.question, 300);
+  const subject = str(body.subject, 80);
+  if (!question || !subject) return bad("Subject and question are required.");
+  const review: MemoryReview = {
+    id: newId("rev"),
+    subject,
+    topic: str(body.topic, 180),
+    question,
+    answer: str(body.answer, 600),
+    step: 0,
+    dueOn: firstReviewOn(istDate()),
+  };
+  await insertReview(scope, review);
+  return json({ review });
+}
+
+async function patchReview(scope: Scope, request: Request) {
+  const body = await readBody(request);
+  if (typeof body.remembered !== "boolean") return bad("Say if you remembered it.");
+  const current = (await listReviews(scope)).find((item) => item.id === str(body.id, 80));
+  if (!current) return bad("Question not found", 404);
+  const today = istDate();
+  // A double tap or a second open tab must not move the question twice.
+  if (current.dueOn === null || current.dueOn > today) return json({ ok: true });
+  const next = gradeReview(current.step, body.remembered, today);
+  await updateReviewSchedule(scope, current.id, next.step, next.dueOn);
+  return json({ ok: true });
+}
+
+async function removeReview(scope: Scope, request: Request) {
+  const body = await readBody(request);
+  await deleteReview(scope, str(body.id, 80));
   return json({ ok: true });
 }
 
